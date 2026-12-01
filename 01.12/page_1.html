@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOUNDCRAFT — Магазин музыкальных инструментов</title>
+    <link rel="stylesheet" href="page_1.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">SOUND<span>WAVE</span></div>
+            <nav class="nav">
+                <a href="#catalog">Каталог</a>
+                <a href="#benefits">О магазине</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="header-phone">+7 (900) 676-72-28</div>
+            <button class="cart-btn" id="openCartBtn">
+                🛒 Корзина <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Твой идеальный звук начинается здесь</h1>
+            <p>Гитары, клавишные, ударные и студийное оборудование от мировых брендов. Настройка и проверка мастером перед отправкой.</p>
+            <a href="#catalog" class="btn btn-primary">Выбрать инструмент</a>
+        </div>
+    </section>
+
+    <!-- Каталог товаров -->
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <h2 class="section-title">Популярные инструменты</h2>
+            <div class="catalog-controls">
+                <div class="filter-buttons" id="filterButtons">
+                    <button class="filter-btn active" data-category="all">Все инструменты</button>
+                    <button class="filter-btn" data-category="guitar">Гитары</button>
+                    <button class="filter-btn" data-category="synth">Клавишные</button>
+                    <button class="filter-btn" data-category="drums">Ударные</button>
+                </div>
+                <input type="text" id="searchInput" class="search-input" placeholder="Поиск по названию...">
+            </div>
+
+            <div class="catalog-grid">
+                <!-- Карточка 1 -->
+                <div class="product-card" data-category="guitar">
+                    <div class="product-badge">Хит</div>
+                    <img src="Фото/images.jpeg" alt="" class="product-img">
+                    <div class="product-info">
+                        <span class="product-category">Электрогитары</span>
+                        <h3 class="product-title">Fender Player Stratocaster</h3>
+                        <p class="product-desc">Корпус из ольхи, кленовый гриф, 3 сингла Alnico 5, цвет Sunburst.</p>
+                        <div class="product-footer">
+                            <span class="product-price">78 900 ₽</span>
+                            <button class="btn btn-buy">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="product-card" data-category="guitar">
+                    <img src="Фото/yam1.jpeg" alt="Акустическая гитара" class="product-img">
+                    <div class="product-info">
+                        <span class="product-category">Акустические гитары</span>
+                        <h3 class="product-title">Yamaha FG800 Natural</h3>
+                        <p class="product-desc">Верхняя дека из массива ели, форма дредноут, насыщенный объемный тембр.</p>
+                        <div class="product-footer">
+                            <span class="product-price">32 500 ₽</span>
+                            <button class="btn btn-buy">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="product-card" data-category="synth">
+                    <div class="product-badge badge-sale">-15%</div>
+                    <img src="Фото/rol1.jpeg" alt="Синтезатор" class="product-img">
+                    <div class="product-info">
+                        <span class="product-category">Клавишные</span>
+                        <h3 class="product-title">Roland Juno-DS61</h3>
+                        <p class="product-desc">61 клавиша, более 1000 тембров, встроенный вокодер и фразовый сэмплер.</p>
+                        <div class="product-footer">
+                            <span class="product-price">84 000 ₽</span>
+                            <button class="btn btn-buy">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="product-card" data-category="drums">
+                    <img src="Фото/ale1.jpeg" alt="Ударная установка" class="product-img">
+                    <div class="product-info">
+                        <span class="product-category">Ударные</span>
+                        <h3 class="product-title">Alesis Nitro Mesh Kit</h3>
+                        <p class="product-desc">Сетчатые пэды для тихой игры дома, 40 встроенных наборов ударных, USB/MIDI.</p>
+                        <div class="product-footer">
+                            <span class="product-price">46 900 ₽</span>
+                            <button class="btn btn-buy">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="product-card" data-category="bass">
+                    <img src="Фото/iba1.jpeg" alt="Бас-гитара" class="product-img">
+                    <div class="product-info">
+                        <span class="product-category">Бас-гитары</span>
+                        <h3 class="product-title">Ibanez SR300E Black</h3>
+                        <p class="product-desc">4 струны, активная электроника, 3-полосный эквалайзер, тонкий скоростной гриф.</p>
+                        <div class="product-footer">
+                            <span class="product-price">41 200 ₽</span>
+                            <button class="btn btn-buy">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="product-card" data-category="guitar">
+                    <img src="Фото/fab1.webp" alt="Электрогитары" class="product-img">
+                    <div class="product-info">
+                        <span class="product-category">Электрогитары</span>
+                        <h3 class="product-title">Fabio Telecaster</h3>
+                        <p class="product-desc">Двойные седла, два звучка и кленовый гриф</p>
+                        <div class="product-footer">
+                            <span class="product-price">12 800 ₽</span>
+                            <button class="btn btn-buy">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="benefits" class="benefits">
+        <div class="container benefits-grid">
+            <div class="benefit-item">
+                <h3>Отстройка мастером</h3>
+                <p>Перед продажей каждая гитара проходит регулировку анкера, мензуры и высоты струн.</p>
+            </div>
+            <div class="benefit-item">
+                <h3>Комната прослушивания</h3>
+                <p>Приходите в шоурум и протестируйте любой инструмент на ламповых усилител+7 (900) 676-72-28ях.</p>
+            </div>
+            <div class="benefit-item">
+                <h3>Официальная гарантия</h3>
+                <p>Только оригинальные инструменты от официальных дистрибьюторов с гарантией 2 года.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer id="contacts" class="footer">
+        <div class="container footer-inner">
+            <div>
+                <div class="logo">SOUND<span>CRAFT</span></div>
+                <p class="footer-copy">© 2026 Все права захихихи.</p>
+            </div>
+            <div class="footer-contacts">
+                <p>г. Калининград, ул. Пушкина дом Колотушкина</p>
+                <p>Ежедневно с -10:00 до 27:00</p>
+                <p><strong>+7 (900) 676-72-28</strong></p>
+            </div>
+        </div>
+    </footer>
+
+<script src="page_1.js"></script>
+<!-- Модальное окно корзины -->
+<div class="modal-overlay" id="cartModal">
+    <div class="modal-window">
+        <div class="modal-header">
+            <h3>Ваш заказ</h3>
+            <button class="close-modal" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Корзина пока пуста</p>
+        </div>
+        <div class="modal-footer">
+            <div class="cart-total">Итого: <span id="cartTotal">0 ₽</span></div>
+            <form id="orderForm" class="order-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Ваш телефон" required>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Оформить заказ</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Всплывающее уведомление -->
+<div class="toast" id="toast">Товар добавлен в корзину!</div>
+
+<script src="page_1.js"></script>
+</body>
+
+</body>
+</html>
